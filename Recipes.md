@@ -1,8 +1,7 @@
-# MagentaRecipes Recipes
-## 'Vanilla' Recipes
+# 'Vanilla' Recipes
 More to come...
 
-## 'Modded' Recipes
+# 'Modded' Recipes
 Rotten Flesh -> Steak
 - Furnace (1,200 ticks / 1 minute // 5 XP)
 - Campfire (900 ticks / 45 seconds // 0 XP)
